@@ -305,5 +305,4 @@ make: 从服务容器中解析出服务对象，该方法接收你想要解析�
 
 
   [1]: https://github.com/kevinyan815/Learning_Laravel_Kernel/wiki/PHP%E5%8F%8D%E5%B0%84%E5%92%8C%E4%BE%9D%E8%B5%96%E6%B3%A8%E5%85%A5
-  [2]: https://segmentfault.com/a/1190000012918283
   [3]: https://segmentfault.com/a/1190000012918283
