@@ -2,7 +2,7 @@
 
 PHP具有完整的反射 API，提供了对类、接口、函数、方法和扩展进行逆向工程的能力。通过类的反射提供的能力我们能够知道类是如何被定义的，它有什么属性、什么方法、方法都有哪些参数，类文件的路径是什么等很重要的信息。也正式因为类的反射很多PHP框架才能实现依赖注入自动解决类与类之间的依赖关系，这给我们平时的开发带来了很大的方便。 本文主要是讲解如何利用类的反射来实现依赖注入(Dependency Injection)，并不会去逐条讲述PHP Reflection里的每一个API，详细的API参考信息请查阅[官方文档][1]
 
-**再次声明这里实现的依赖注入非常简单，并不能应用到实际开发中去，可以参考我的另一篇文章来了解[laravel框架的服务容器(IocContainer)][2], 在那里会介绍Laravel的服务容器是如何实现依赖注入的。**
+**再次声明这里实现的依赖注入非常简单，并不能应用到实际开发中去，可以参考后面的文章[服务容器(IocContainer)][2], 了解Laravel的服务容器是如何实现依赖注入的。**
 
 为了更好地理解，我们通过一个例子来看类的反射，以及如何实现依赖注入。
 下面这个类代表了坐标系里的一个点，有两个属性横坐标x和纵坐标y。
@@ -237,6 +237,6 @@ float(3.14)*/
 
 
   [1]: http://php.net/manual/zh/intro.reflection.php
-  [2]: https://segmentfault.com/a/1190000012760443
-  [3]: https://segmentfault.com/a/1190000012760443
+  [2]: https://github.com/kevinyan815/Learning_Laravel_Kernel/wiki/%E6%9C%8D%E5%8A%A1%E5%AE%B9%E5%99%A8(IocContainer)
+  [3]: https://github.com/kevinyan815/Learning_Laravel_Kernel/wiki/%E6%9C%8D%E5%8A%A1%E5%AE%B9%E5%99%A8(IocContainer)
   [4]: https://github.com/kevinyan815/php_reflection_dependency_injection_demo/blob/master/reflection.php
